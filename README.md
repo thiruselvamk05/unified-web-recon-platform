@@ -361,7 +361,7 @@ Distributed under the MIT License.
 
 ## Author
 
-**Ragul S**
+**THIRUSELVAM K**
 
-Cybersecurity | Application Security | Web & API Security
+Cybersecurity | Penetration Tester | Web & API Security
 
